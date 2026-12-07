@@ -1,0 +1,58 @@
+{
+  "title": "Analysis code for pre-onset physical activity and years lived without moderate-to-severe pain after arthritis",
+  "description": "R and Python analysis code for a five-cohort continuous-time four-state Markov study of pre-onset physical activity and expected years without moderate-to-severe pain after arthritis. Patient-level data are not included.",
+  "license": "mit",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-07",
+  "keywords": [
+    "arthritis",
+    "physical activity",
+    "pain",
+    "multistate model",
+    "Markov model",
+    "ageing cohorts",
+    "meta-analysis",
+    "R",
+    "Python"
+  ],
+  "creators": [
+    {
+      "name": "Meng, Deqian",
+      "affiliation": "Department of Rheumatology and Immunology, Huaian Clinical College of Xuzhou Medical University; Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Pan, Qiuyin",
+      "affiliation": "Department of Acupuncture and Rehabilitation Medicine, the Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Zhang, Xueqin",
+      "affiliation": "Department of Rheumatology and Immunology, Huaian Clinical College of Xuzhou Medical University; Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Lu, Yang",
+      "affiliation": "Department of Acupuncture and Rehabilitation Medicine, the Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Yin, Huiting",
+      "affiliation": "Department of Rheumatology and Immunology, Huaian Clinical College of Xuzhou Medical University; Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Li, Ju",
+      "affiliation": "Department of Rheumatology and Immunology, Huaian Clinical College of Xuzhou Medical University; Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Zhong, Yun",
+      "affiliation": "Department of Geriatrics, the Affiliated Huai'an No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Bi, Chuanhao",
+      "affiliation": "Department of Acupuncture and Rehabilitation Medicine, the Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    },
+    {
+      "name": "Wang, Kai",
+      "affiliation": "Department of Rheumatology and Immunology, Huaian Clinical College of Xuzhou Medical University; Affiliated Huaian No.1 People's Hospital of Nanjing Medical University"
+    }
+  ]
+}

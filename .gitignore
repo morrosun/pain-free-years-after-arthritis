@@ -1,0 +1,27 @@
+# Source data and derived outputs
+data/
+out/
+figures/
+*.csv
+*.tsv
+*.dta
+*.RData
+*.rds
+*.parquet
+*.png
+*.jpg
+*.pdf
+*.tiff
+
+# Local editor / session artefacts
+.Rproj.user/
+.Rhistory
+.RData
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
