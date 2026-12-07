@@ -47,7 +47,7 @@ Patient-level source data and derived person-level tables; model fits and numeri
 
 ## Citation
 
-Version 1.0.0 is archived in Zenodo. Please cite the version-specific DOI once the release has been published.
+Version 1.0.0 is archived in Zenodo: [https://doi.org/10.5281/zenodo.24915057](https://doi.org/10.5281/zenodo.24915057). Please cite this version-specific DOI when using the analysis code.
 
 ## License
 
